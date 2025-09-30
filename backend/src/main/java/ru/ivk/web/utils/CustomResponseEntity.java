@@ -11,5 +11,6 @@ import lombok.Setter;
 @Setter
 public class CustomResponseEntity<T> {
     private String details;
+    private String status;
     private T data;
 }
